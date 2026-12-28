@@ -174,7 +174,7 @@ func create(c *cli.Context) error {
 	if err != nil {
 		panic("The programmer did something dumb.")
 	}
-	err = ioutil.WriteFile(f, j, 0755)
+	err = ioutil.WriteFile(f, j, 0644)
 	if err != nil {
 		fmt.Errorf("Could not initialize JSON file: %s", err)
 		os.Exit(1)
